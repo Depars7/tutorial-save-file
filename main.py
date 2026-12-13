@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Writes one product review of being human to entry.txt."""
+"""Writes one product review of being human to entry.txt.
+
+Framed as a game review: an overlong tutorial, controls that shift
+mid-play, and a save file stored in the least reliable hardware.
+"""
 import os
 
 LINE = (
